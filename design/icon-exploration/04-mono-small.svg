@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="等宽时刻 · 小尺寸">
+<title>等宽时刻 · 小尺寸</title><defs><linearGradient id="tile" x1="0" y1="0" x2="0.75" y2="1"><stop stop-color="#4169e3"/><stop offset="1" stop-color="#3152ce"/></linearGradient></defs>
+<rect x="64" y="64" width="896" height="896" rx="202" fill="url(#tile)"/>
+<rect x="65.5" y="65.5" width="893" height="893" rx="200.5" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>
+<path fill="#f5f7ff" d="M373.047 0.000 L229.004 0.000 L229.004 603.027 L43.945 603.027 L43.945 729.004 L558.105 729.004 L558.105 603.027 L373.047 603.027 Z" transform="translate(239.000 332.000) scale(0.603563 -0.603563) translate(-43.945 -729.004)"/><rect x="600" y="221" width="200" height="200" rx="28.000000000000004" fill="none" stroke="#f5f7ff" stroke-width="36"/><path d="M700 262.0 V321 H651.0" fill="none" stroke="#f5f7ff" stroke-width="45.0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

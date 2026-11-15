@@ -1,0 +1,68 @@
+[
+  {
+    "id": "01-grid",
+    "number": "01",
+    "title": "原稿精修",
+    "subtitle": "Ti / me · 无衬线",
+    "font": "草稿字形 · 矢量精修",
+    "color": "#F3F4F6 / #20252C",
+    "desc": "保留两行排字与右上角小钟，加厚钟面线条，统一字标与时钟的分量。",
+    "reason": "最贴近草稿",
+    "background": "#f3f4f6"
+  },
+  {
+    "id": "02-dial",
+    "number": "02",
+    "title": "钟面主导",
+    "subtitle": "Time · 圆润字形",
+    "font": "Arial Rounded Bold",
+    "color": "#143A32 / #BCECCF",
+    "desc": "用大钟面建立第一眼识别，Time 完整单行排在下方，适合优先强调时钟用途。",
+    "reason": "小尺寸优先",
+    "background": "#143a32"
+  },
+  {
+    "id": "03-letter",
+    "number": "03",
+    "title": "字母成钟",
+    "subtitle": "Time · 字形融合",
+    "font": "Avenir Next Bold · 定制 i",
+    "color": "#252B36 / #F4DD82",
+    "desc": "把 i 的圆点放大为时钟，Time 连成一行，字标和图形成为同一个符号。",
+    "reason": "字标辨识度",
+    "background": "#252b36"
+  },
+  {
+    "id": "04-mono",
+    "number": "04",
+    "title": "等宽时刻",
+    "subtitle": "Ti / me · 等宽粗体",
+    "font": "Menlo Bold",
+    "color": "#3152CE / #F5F7FF",
+    "desc": "等宽字母搭配方形小钟，以更规整的网格呼应菜单栏里的数字时间。",
+    "reason": "数字工具感",
+    "background": "#3152ce"
+  },
+  {
+    "id": "05-editorial",
+    "number": "05",
+    "title": "纸面时间",
+    "subtitle": "Ti / me · 衬线粗体",
+    "font": "Georgia Bold",
+    "color": "#F0E6D4 / #633C2F",
+    "desc": "衬线字形带来明显的笔画对比，酒红钟面与暖纸色让文字更有性格。",
+    "reason": "文字气质鲜明",
+    "background": "#f0e6d4"
+  },
+  {
+    "id": "06-corner",
+    "number": "06",
+    "title": "角落时钟",
+    "subtitle": "Time · 转角指针",
+    "font": "Avenir Next Bold",
+    "color": "#C64C36 / #FFF1DB",
+    "desc": "将屏幕的右上角转成钟框，指针沿转角展开，直接回应 Corner Time 的使用位置。",
+    "reason": "产品语义最强",
+    "background": "#c64c36"
+  }
+]

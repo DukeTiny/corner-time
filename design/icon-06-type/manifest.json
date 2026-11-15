@@ -1,0 +1,160 @@
+[
+  {
+    "id": "a1-tracking",
+    "label": "A1",
+    "group": "A · 只调字距",
+    "title": "均匀字距",
+    "font": "AvenirNext-Bold",
+    "fontLabel": "Avenir Next Bold",
+    "mode": "tracking",
+    "weights": [
+      1,
+      1,
+      1
+    ],
+    "desc": "沿用原字体和字高，三个字母间隔等量增加。",
+    "extraGaps": [
+      55.03626037570992,
+      55.03626037570992,
+      55.03626037570992
+    ],
+    "wordHeight": 128.0,
+    "emSize": 167.75884665792924,
+    "visibleBounds": [
+      247.0,
+      712.0,
+      805.0,
+      840.0
+    ]
+  },
+  {
+    "id": "b1-font",
+    "label": "B1",
+    "group": "B · 只换字体",
+    "title": "自然字距 · 无衬线",
+    "font": "HelveticaNeue-Bold",
+    "fontLabel": "Helvetica Neue Bold",
+    "mode": "font",
+    "desc": "保留字体默认字距，等比调整字号，让字标自然占满对齐宽度。",
+    "extraGaps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wordHeight": 175.84982178980832,
+    "emSize": 241.88421154031406,
+    "visibleBounds": [
+      247.0,
+      688.0750891050958,
+      805.0,
+      863.9249108949041
+    ]
+  },
+  {
+    "id": "c1-combined",
+    "label": "C1",
+    "group": "C · 字体 + 字距",
+    "title": "无衬线 + 字距",
+    "font": "HelveticaNeue-Bold",
+    "fontLabel": "Helvetica Neue Bold",
+    "mode": "combined",
+    "weights": [
+      1,
+      1,
+      1
+    ],
+    "desc": "与 B1 使用同一字体，恢复原稿字高，再通过均匀字距达到总宽。",
+    "extraGaps": [
+      50.611747923990016,
+      50.611747923990016,
+      50.611747923990016
+    ],
+    "wordHeight": 128.0,
+    "emSize": 176.06602475928474,
+    "visibleBounds": [
+      247.0,
+      712.0,
+      805.0,
+      840.0
+    ]
+  },
+  {
+    "id": "a2-optical",
+    "label": "A2",
+    "group": "A · 只调字距",
+    "title": "光学字距",
+    "font": "AvenirNext-Bold",
+    "fontLabel": "Avenir Next Bold",
+    "mode": "tracking",
+    "weights": [
+      0.7,
+      1.1,
+      1.2
+    ],
+    "desc": "沿用原字体与字高，少加 T–i 间距，多给 i–m 和 m–e 留白。",
+    "extraGaps": [
+      38.52538226299694,
+      60.53988641328092,
+      66.0435124508519
+    ],
+    "wordHeight": 128.0,
+    "emSize": 167.75884665792924,
+    "visibleBounds": [
+      247.0,
+      712.0,
+      805.0,
+      840.0
+    ]
+  },
+  {
+    "id": "b2-rounded",
+    "label": "B2",
+    "group": "B · 只换字体",
+    "title": "自然字距 · 圆体",
+    "font": "ArialRoundedMTBold",
+    "fontLabel": "Arial Rounded Bold",
+    "mode": "font",
+    "desc": "用圆体呼应时钟圆头指针，默认字距不变，等比调整字号对齐。",
+    "extraGaps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wordHeight": 177.42748414376322,
+    "emSize": 241.60338266384778,
+    "visibleBounds": [
+      247.0,
+      687.2862579281184,
+      805.0,
+      864.7137420718816
+    ]
+  },
+  {
+    "id": "c2-combined-rounded",
+    "label": "C2",
+    "group": "C · 字体 + 字距",
+    "title": "圆体 + 字距",
+    "font": "ArialRoundedMTBold",
+    "fontLabel": "Arial Rounded Bold",
+    "mode": "combined",
+    "weights": [
+      1,
+      1,
+      1
+    ],
+    "desc": "与 B2 使用同一字体，恢复原稿字高，增加字距后仍保持左右对齐。",
+    "extraGaps": [
+      51.81560283687943,
+      51.81560283687943,
+      51.81560283687943
+    ],
+    "wordHeight": 128.0,
+    "emSize": 174.29787234042553,
+    "visibleBounds": [
+      247.0,
+      712.0,
+      805.0,
+      840.0
+    ]
+  }
+]

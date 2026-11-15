@@ -1,0 +1,122 @@
+[
+  {
+    "prefix": "b",
+    "font": "Baskerville-Bold",
+    "name": "Baskerville",
+    "desc": "笔画对比与楔形衬线偏古典书籍风格，字腹较宽。",
+    "id": "b1-baskerville",
+    "label": "B1",
+    "text": "Time",
+    "title": "Baskerville · Time",
+    "wordHeight": 155.88256227758006,
+    "wordAspect": 3.5796178343949046,
+    "mAspect": 2.276995305164319,
+    "visibleBounds": [
+      247.0,
+      698.05871886121,
+      805.0,
+      853.94128113879
+    ],
+    "extraTracking": 0
+  },
+  {
+    "prefix": "g",
+    "font": "Georgia-Bold",
+    "name": "Georgia",
+    "desc": "粗壮衬线与饱满字腹，文字分量更接近时钟的圆头线条。",
+    "id": "g1-georgia",
+    "label": "G1",
+    "text": "Time",
+    "title": "Georgia · Time",
+    "wordHeight": 165.56619718309858,
+    "wordAspect": 3.3702531645569622,
+    "mAspect": 1.9636898920510304,
+    "visibleBounds": [
+      247.0,
+      693.2169014084507,
+      805.0,
+      858.7830985915492
+    ],
+    "extraTracking": 0
+  },
+  {
+    "prefix": "c",
+    "font": "Cochin-Bold",
+    "name": "Cochin",
+    "desc": "细节更有雕刻感，m 的展开与弯曲衬线带来古典气质。",
+    "id": "c1-cochin",
+    "label": "C1",
+    "text": "Time",
+    "title": "Cochin · Time",
+    "wordHeight": 179.20786516853934,
+    "wordAspect": 3.1137026239067054,
+    "mAspect": 2.00507614213198,
+    "visibleBounds": [
+      247.0,
+      686.3960674157304,
+      805.0,
+      865.6039325842697
+    ],
+    "extraTracking": 0
+  },
+  {
+    "prefix": "b",
+    "font": "Baskerville-Bold",
+    "name": "Baskerville",
+    "desc": "笔画对比与楔形衬线偏古典书籍风格，字腹较宽。",
+    "id": "b2-baskerville",
+    "label": "B2",
+    "text": "time",
+    "title": "Baskerville · time",
+    "wordHeight": 181.3371665133395,
+    "wordAspect": 3.0771408351026186,
+    "mAspect": 2.276995305164319,
+    "visibleBounds": [
+      247.0,
+      685.3314167433302,
+      805.0000000000001,
+      866.6685832566698
+    ],
+    "extraTracking": 0
+  },
+  {
+    "prefix": "g",
+    "font": "Georgia-Bold",
+    "name": "Georgia",
+    "desc": "粗壮衬线与饱满字腹，文字分量更接近时钟的圆头线条。",
+    "id": "g2-georgia",
+    "label": "G2",
+    "text": "time",
+    "title": "Georgia · time",
+    "wordHeight": 185.56935382024835,
+    "wordAspect": 3.0069620253164557,
+    "mAspect": 1.9636898920510304,
+    "visibleBounds": [
+      247.0,
+      683.2153230898758,
+      804.9999999999999,
+      868.7846769101242
+    ],
+    "extraTracking": 0
+  },
+  {
+    "prefix": "c",
+    "font": "Cochin-Bold",
+    "name": "Cochin",
+    "desc": "细节更有雕刻感，m 的展开与弯曲衬线带来古典气质。",
+    "id": "c2-cochin",
+    "label": "C2",
+    "text": "time",
+    "title": "Cochin · time",
+    "wordHeight": 201.25552050473186,
+    "wordAspect": 2.772594752186589,
+    "mAspect": 2.00507614213198,
+    "visibleBounds": [
+      247.0,
+      675.372239747634,
+      805.0,
+      876.6277602523659
+    ],
+    "extraTracking": 0
+  }
+]

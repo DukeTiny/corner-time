@@ -1,0 +1,12 @@
+[
+  {
+    "id": "b2-black",
+    "title": "B2 · 透明底黑色",
+    "ink": "#000000"
+  },
+  {
+    "id": "b2-white",
+    "title": "B2 · 透明底白色",
+    "ink": "#ffffff"
+  }
+]
